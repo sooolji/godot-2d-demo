@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://drs5yp2g6ybla"]
+
+[node name="Mob" type="RigidBody2D" unique_id=1573897291]
+collision_mask = 0
+gravity_scale = 0.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=646702299]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=546604033]
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1750082065]
